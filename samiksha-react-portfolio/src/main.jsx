@@ -10,7 +10,7 @@ import './styles.css';
 const leadership = [
   {
     role: 'President', group: 'Health Occupations Students of America (HOSA)',
-    period: '2025 – Present · Grade 12', hours: '140+ hours',
+    period: '2025 – 2026 · Grade 12', hours: '140+ hours',
     points: [
       'Led planning and coordination for the chapter Fall Festival, overseeing event logistics, volunteer roles, and activities.',
       'Introduced ideas to strengthen member engagement, outreach, and participation.',
@@ -20,7 +20,7 @@ const leadership = [
   },
   {
     role: 'Treasurer & Senior Class Reporter', group: 'Student Council',
-    period: '2025 – Present · Grade 12', hours: '62+ hours',
+    period: '2025 – 2026 · Grade 12', hours: '62+ hours',
     points: [
       'Managed financial records, tracked deposits and withdrawals, and maintained accurate ledgers.',
       'Monitored account balances and shared budget updates to support event planning.',
@@ -49,7 +49,7 @@ const service = [
 ];
 
 const clubs = [
-  { name: 'National Honor Society', detail: 'General Member · 2024–Present', desc: 'Supported 5+ school blood drives, community outreach, and local elementary school events.' },
+  { name: 'National Honor Society', detail: 'General Member · 2024–2026', desc: 'Supported 5+ school blood drives, community outreach, and local elementary school events.' },
   { name: 'HOSA', detail: 'Member from Grade 10 · President in Grade 12', desc: 'Participated in chapter events, leadership activities, and conference learning.' },
   { name: 'Student Council', detail: 'Leadership roles · Grades 10–12', desc: 'Contributed to school events, fundraising, student communications, and community service.' }
 ];
@@ -82,7 +82,7 @@ function App() {
               </div>
               <div className="hero-meta">
                 <span><MapPin size={15}/> Forney, Texas</span>
-                <span><GraduationCap size={16}/> Class of 2026</span>
+                <span><GraduationCap size={16}/> UT Dallas · Pre-Med</span>
               </div>
             </div>
             <div className="hero-art" aria-label="Decorative initials graphic">
@@ -104,15 +104,15 @@ function App() {
           <div className="intro-content">
             <h2>Learning, leading,<br/><em>and giving back.</em></h2>
             <div className="intro-text">
-              <p className="large-copy">I’m a recent graduate of Forney High School with a strong interest in healthcare, leadership, and community engagement.</p>
+              <p className="large-copy">I’m an undergraduate student at The University of Texas at Dallas, pursuing a pre-medical pathway while building on a foundation of leadership and community service.</p>
               <p>Through student organizations and volunteer work, I’ve developed a foundation in organization, communication, teamwork, and event coordination. I enjoy bringing people together around a shared goal and creating experiences that make a positive difference.</p>
-              <p>My experiences have strengthened my interest in a future where I can combine curiosity, compassion, and service to help others.</p>
+              <p>As I begin my college journey, I’m continuing to explore the sciences, seek meaningful experiences, and prepare for a future in medicine. I’m especially interested in combining curiosity, compassion, and service to help others.</p>
             </div>
           </div>
-          <div className="education-strip">
+          <div className="education-strip education-stack">
             <div className="edu-icon"><GraduationCap size={24}/></div>
-            <div><span className="mini-label">EDUCATION</span><strong>Forney High School</strong><span>Forney, Texas · 2022–2026</span></div>
-            <div className="edu-date"><span className="mini-label">GRADUATION</span><strong>May 22, 2026</strong></div>
+            <div className="education-record current-education"><span className="mini-label">CURRENT EDUCATION</span><strong>The University of Texas at Dallas</strong><span>Undergraduate Student · Pre-Medical Pathway</span><span>Richardson, Texas · 2026–Present</span></div>
+            <div className="education-record previous-education"><span className="mini-label">PREVIOUS EDUCATION</span><strong>Forney High School</strong><span>Forney, Texas · 2022–2026</span><span>Graduated May 22, 2026</span></div>
           </div>
         </section>
 

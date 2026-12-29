@@ -1,6 +1,6 @@
 # Samiksha Natarajan — Portfolio
 
-A responsive React + Vite portfolio website with a downloadable resume.
+A responsive React + Vite portfolio website with a downloadable resume. The education section reflects current undergraduate study at The University of Texas at Dallas on a pre-medical track, while retaining Forney High School as previous education.
 
 ## Run locally
 1. Install Node.js (LTS).
